@@ -1,4 +1,4 @@
-
+#Genius
 
 An enterprise web application that offers ~5 generative AI algorithms for conversation, image, video, and music creation. Built with TypeScript, React, Next.js, Prisma, PlanetScale, Stripe API, OpenAI API, Riffusion, and Zeroscope.[Live Link](https://genius-navy-zeta.vercel.app/)<br/>
 <br/>
